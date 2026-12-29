@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4fce8; /* Light yellow-green background */
+}
+
+/* Blue top header bar */
+.top-bar {
+    background-color: #1e4280;
+    color: white;
+    padding: 15px 25px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Menu heading area */
+.menu-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.menu-section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* Row container for the 3 cards */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Individual food cards */
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 240px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 12px 0 5px;
+    font-size: 20px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.desc {
+    color: #555;
+    font-size: 14px;
+    margin: 5px 0 15px;
+}
+
+/* Orange Order Now button */
+button {
+    background-color: #f28436;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d96d20;
+}
+
+/* Bottom Footer */
+footer {
+    background-color: #1e4280;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+    font-size: 14px;
+}
